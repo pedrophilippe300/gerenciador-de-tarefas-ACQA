@@ -1,0 +1,270 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #17243b;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 20% 5%, rgba(216, 229, 255, 0.6), transparent 34rem),
+    #f5f7fb;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.pagina {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  align-items: center;
+  padding: 72px 20px 24px;
+}
+
+.painel {
+  width: min(100%, 620px);
+  padding: 40px;
+  border: 1px solid #e8edf5;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 24px 70px rgba(32, 54, 91, 0.09);
+}
+
+.cabecalho {
+  margin-bottom: 32px;
+}
+
+.sobretitulo {
+  margin: 0 0 10px;
+  color: #536fce;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2 {
+  font-family: "Manrope", sans-serif;
+}
+
+h1 {
+  margin-bottom: 8px;
+  font-size: clamp(2rem, 6vw, 2.5rem);
+  letter-spacing: -0.055em;
+}
+
+.descricao {
+  margin-bottom: 0;
+  color: #718099;
+  font-size: 0.95rem;
+}
+
+.rotulo-campo {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.linha-formulario {
+  display: flex;
+  gap: 10px;
+}
+
+.linha-formulario input {
+  width: 100%;
+  min-width: 0;
+  padding: 13px 15px;
+  border: 1px solid #dfe5ef;
+  border-radius: 10px;
+  outline: none;
+  color: #17243b;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.linha-formulario input::placeholder {
+  color: #a0a9b8;
+}
+
+.linha-formulario input:focus {
+  border-color: #7088df;
+  box-shadow: 0 0 0 3px rgba(112, 136, 223, 0.15);
+}
+
+.botao-adicionar {
+  flex-shrink: 0;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 10px;
+  background: #536fce;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition: background 150ms ease, transform 150ms ease;
+}
+
+.botao-adicionar:hover {
+  transform: translateY(-1px);
+  background: #405bb8;
+}
+
+.resumo-lista {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 34px 0 15px;
+}
+
+.resumo-lista h2 {
+  margin: 0;
+  font-size: 1.05rem;
+  letter-spacing: -0.025em;
+}
+
+.resumo-lista span {
+  color: #718099;
+  font-size: 0.8rem;
+}
+
+.filtros {
+  display: flex;
+  gap: 7px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.botao-filtro {
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #718099;
+  font-size: 0.84rem;
+  font-weight: 600;
+  transition: color 150ms ease, background 150ms ease;
+}
+
+.botao-filtro:hover {
+  background: #f2f4fb;
+  color: #405bb8;
+}
+
+.botao-filtro.ativo {
+  background: #edf1ff;
+  color: #405bb8;
+}
+
+.lista-tarefas {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 8px 0 0;
+  list-style: none;
+}
+
+.item-tarefa {
+  display: flex;
+  min-height: 58px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 4px;
+  border-bottom: 1px solid #f0f2f6;
+}
+
+.controle-tarefa {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.controle-tarefa input {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  accent-color: #536fce;
+  cursor: pointer;
+}
+
+.texto-tarefa {
+  overflow-wrap: anywhere;
+  font-size: 0.93rem;
+}
+
+.concluida .texto-tarefa {
+  color: #9aa4b4;
+  text-decoration: line-through;
+}
+
+.estado-tarefa {
+  flex-shrink: 0;
+  color: #8793a7;
+  font-size: 0.72rem;
+}
+
+.concluida .estado-tarefa {
+  color: #5a8b76;
+}
+
+.lista-vazia {
+  margin: 0;
+  padding: 26px 8px 10px;
+  color: #8793a7;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.rodape {
+  margin-top: auto;
+  padding-top: 28px;
+  color: #9aa4b4;
+  font-size: 0.78rem;
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  .pagina {
+    padding: 32px 14px 20px;
+  }
+
+  .painel {
+    padding: 28px 20px;
+  }
+
+  .linha-formulario {
+    flex-direction: column;
+  }
+
+  .botao-adicionar {
+    min-height: 46px;
+  }
+}
